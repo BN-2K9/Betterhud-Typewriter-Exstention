@@ -11,3 +11,5 @@ Once you started the webinterface you will the new entries listed.
 
 <h3>Development note:</h3>
 This plugin is still in early development a lot may change. If you have any issue or feature requests please place it on the [Issues Tab](https://github.com/BN-2K9/ItemsAdder-Typewriter-Extension/issues) on the GitHub page.
+
+And yes this is my first kotlin project.

@@ -1,4 +1,4 @@
-package dev.bn2k9.variableEntries
+package com.bn2k9.itemsaddertypewriterexstention.variableEntries
 
 import com.typewritermc.core.books.pages.Colors
 import com.typewritermc.core.extension.annotations.Entry

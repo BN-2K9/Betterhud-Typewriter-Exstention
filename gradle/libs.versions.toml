@@ -1,0 +1,6 @@
+[versions]
+# Dependency versions
+itemsadder-api = "4.0.18-beta-10"
+
+[libraries]
+itemsadder-api = { module = "beer.devs:itemsadder-api", version.ref = "itemsadder-api" }

@@ -3,8 +3,8 @@ plugins {
     id("com.typewritermc.module-plugin") version "2.1.0"
 }
 
-group = "dev.bn2k9"
-version = "0.1"
+group = "com.bn2k9"
+version = "0.2"
 
 typewriter {
     namespace = "bn2k9"
@@ -13,7 +13,7 @@ typewriter {
         name = "ItemsAdder"
         shortDescription = "Add ItemsAdder support to Typewriter"
         description = "Very long and cool description that no one is ever gonna read. So why would i need to write it! And yet it isn't long enough...."
-        engineVersion = "0.9.0-beta-174"
+        engineVersion = "0.9.0-beta-177"
         channel = com.typewritermc.moduleplugin.ReleaseChannel.BETA
 
         paper {
@@ -24,14 +24,11 @@ typewriter {
 }
 
 dependencies {
-    compileOnly("dev.lone:api-itemsadder:4.0.10")
+    compileOnly(libs.itemsadder.api)
 }
 
 repositories {
     mavenCentral()
-    maven {
-        url = uri("https://maven.devs.beer/")
-    }
 }
 
 kotlin {
