@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.3.0"
+    kotlin("jvm") version "2.5.0"
     id("com.typewritermc.module-plugin") version "2.1.0"
 }
 
